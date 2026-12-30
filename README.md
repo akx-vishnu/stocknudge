@@ -7,7 +7,7 @@ Built by [Akshaj V Nair](https://akshajvnair.vercel.app) · [GitHub: akx-vishnu]
 
 **Know what to reorder before the shelf is empty.** Upload a sales CSV and StockNudge tells a small shop what to order today, how much, from which supplier, and which products are quietly tying up cash. It drafts one purchase order per supplier and explains every number.
 
-**Live demo: https://stocknudge-akshaj.vercel.app** (no sign-up, synthetic data)
+**Live demo: https://stocknudge.vercel.app** (no sign-up, synthetic data)
 
 ![StockNudge landing page](docs/landing-top.png)
 

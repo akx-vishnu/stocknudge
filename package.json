@@ -6,7 +6,7 @@
   "type": "module",
   "license": "MIT",
   "author": "Akshaj V Nair",
-  "homepage": "https://stocknudge-akshaj.vercel.app",
+  "homepage": "https://stocknudge.vercel.app",
   "repository": { "type": "git", "url": "git+https://github.com/akx-vishnu/stocknudge.git" },
   "keywords": ["inventory", "reorder-point", "retail", "demand-forecast", "purchase-order", "saas"],
   "engines": { "node": ">=20" },
